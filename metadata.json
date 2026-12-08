@@ -1,0 +1,6 @@
+{
+  "name": "BHARAT OS",
+  "description": "BHARAT OS 1.0 — An Indian-inspired native Android desktop operating environment with multi-window management, shell terminal, browser, file explorer, and built-in productivity suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
